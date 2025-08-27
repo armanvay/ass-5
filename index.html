@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Service Directory</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- prat-1 -->
+    <div class="fr-nav flex justify-between">
+      <div class="flex items-center gap-4 ml-9">
+        <img class="size-20" src="assets/logo.png" alt="" />
+        <h1 class="font-extrabold text-[#006747]">
+          Emergency <br />
+          Service
+        </h1>
+      </div>
+      <div class="flex items-center mr-2 gap-6">
+        <div class="flex gap-1 bg-[#41ff6b1a] p-4 rounded-[20px]">
+          <p class="font-bold">0</p>
+          <img class="size-6" src="assets/heart.png" alt="" />
+        </div>
+        <div class="flex gap-1 bg-[#41ff6b1a] p-3 rounded-[20px]">
+          <p class="font-bold">100</p>
+          <img class="size-6" src="assets/coin.png" alt="" />
+        </div>
+        <div>
+          <button
+            class="font-bold bg-[#00a63e] pl-9 pr-9 pt-3 pb-3 rounded-[50px] text-white"
+          >
+            copy
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- prat-2 -->
+    <div
+      class="items-center text-center flex flex-col justify-center bg-linear-to-r/srgb from-[#013223] via-[#006747] to-[#013223] p-[28px] pb-[57px]"
+    >
+      <div>
+        <img class="size-[100px]" src="assets/logo-dark.png" alt="" />
+      </div>
+      <h1 class="font-bold text-white">Emergency Service Directory</h1>
+      <p class="text-white">
+        Government Emergency Services at Your Fingertip - A Project by
+        Government of the People,s Republic of Bangladesh
+      </p>
+    </div>
+    <!-- prat-3 -->
+    <main class="bg-green-50 min-h-screen flex items-start justify-center p-6">
+      <div class="w-full max-w-7xl grid grid-cols-4 gap-6">
+        <!-- Left side: Hotline Cards (3 columns) -->
+        <div
+          class="col-span-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class=" p-2 rounded-lg">
+                 
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/emergency.png" alt="">
+                  <h3 class="font-semibold">National Emergency Number</h3>
+                  <p class="text-sm text-gray-500">Emergency</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">999</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">All</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class="p-2 rounded-lg">
+                 
+                </div>
+                <div>
+                  <img class="size-10 bg-[#dfefff]" src="assets/police.png" alt="">
+                  <h3 class="font-semibold">Police Helpline</h3>
+                  <p class="text-sm text-gray-500">Police</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">999</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">Police</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class=" p-2 rounded-lg">
+                  
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/fire-service.png" alt="">
+                  <h3 class="font-semibold">Fire Service</h3>
+                  <p class="text-sm text-gray-500">Fire</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">199</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">Fire</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+          <!-- crad--4 -->
+          <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class="p-2 rounded-lg">
+                  
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/ambulance.png" alt="">
+                  <h3 class="font-semibold">Ambulance Service</h3>
+                  <p class="text-sm text-gray-500">Ambulance</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">1994-999999</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">Health</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+          <!-- crad---5 -->
+                  <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class="p-2 rounded-lg">
+                  
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/emergency.png" alt="">
+                  <h3 class="font-semibold">Women & Child Helpline</h3>
+                  <p class="text-sm text-gray-500">Women & Child Helpline</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">109</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">Help</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+          <!-- crad---6 -->
+                    <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class="p-2 rounded-lg">
+                  
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/emergency.png" alt="">
+                  <h3 class="font-semibold">Anti-Corruption Helpline</h3>
+                  <p class="text-sm text-gray-500">Anti-Corruption</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">106</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">Govt.</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+          <!-- crad---7 -->
+                    <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class="p-2 rounded-lg">
+                  
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/coin.png" alt="">
+                  <h3 class="font-semibold">Electricity Helpline</h3>
+                  <p class="text-sm text-gray-500">Electricity Outage</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">16216</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">Electricity</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+          <!-- crad---8 -->
+                    <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class="p-2 rounded-lg">
+                  
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/brac.png" alt="">
+                  <h3 class="font-semibold">Brac Helpline</h3>
+                  <p class="text-sm text-gray-500">Brac</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">16445</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">NGO</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+          <!-- crad---9 -->
+                    <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div class="flex items-start justify-between">
+              <div class="flex items-center gap-2">
+                <div class="p-2 rounded-lg">
+                  
+                </div>
+                <div>
+                  <img class="size-10 bg-[#ffe3e2]" src="assets/Bangladesh-Railway.png" alt="">
+                  <h3 class="font-semibold">Bangladesh Railway Helpline </h3>
+                  <p class="text-sm text-gray-500">Bangladesh Railway</p>
+                </div>
+              </div>
+              <button class="text-gray-400 hover:text-red-500">♡</button>
+            </div>
+            <div class="my-4 ml-5">
+              <p class="text-2xl font-bold">163</p>
+            </div>
+            <span class="text-xs bg-gray-100 px-2 py-1 rounded">Travel</span>
+            <div class="flex gap-2 mt-4">
+              <button class="flex-1 border rounded-lg py-2 text-sm">
+                📋 Copy
+              </button>
+              <button
+                class="flex-1 bg-green-500 text-white rounded-lg py-2 text-sm hover:bg-green-600"
+              >
+                📞 Call
+              </button>
+            </div>
+          </div>
+
+
+          <!-- আরও Card চাইলে এখানে কপি–পেস্ট করে নাম্বার/নাম বদলাও -->
+        </div>
+
+        <!-- Right side: Sidebar (Call History / অন্য ট্যাব) -->
+        <div class="col-span-1 bg-white rounded-2xl shadow p-5">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-semibold">Call History</h2>
+            <button
+              class="text-sm bg-green-100 text-green-600 px-3 py-1 rounded hover:bg-green-200"
+            >
+              Clear
+            </button>
+         
+    </main>
+  </body>
+</html>
